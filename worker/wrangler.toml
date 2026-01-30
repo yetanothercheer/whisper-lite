@@ -1,0 +1,8 @@
+name = "whisper-lite-translate"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[vars]
+DEEPL_API_URL = "https://api-free.deepl.com/v2/translate"
+
+# Secret (DEEPL_API_KEY) should be added via wrangler secret put or dashboard
